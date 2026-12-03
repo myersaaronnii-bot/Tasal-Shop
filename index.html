@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasal Wine &amp; Liquor </title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+   <!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous" referrerpolicy="no-referrer">
+  <meta name="description" content="Thoughtfully made homeware for the kitchen, living room, bath and garden.">
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Tasal Wine <span>&amp;</span> Liquor</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">The Best Wine, Liquor, and Cigars</p>
+          <h1>Fine Wine, Liquor &amp; More</h1>
+          <p class="lead">Retail and wholesale selections of fine wines, premium spirits, and cigars for every occasion.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-wine">Shop the cellar</a>
+            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Free shipping</strong><span>On orders within Accra</span></div>
+        <div><strong>30-day returns</strong><span>No questions asked</span></div>
+        <div><strong>Made to last</strong><span>Natural, durable materials</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by room</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About us</h2>
+        <p>Tasal Wine &amp; Liquor started with a simple mission: every bottle on the shelf should tell a story. We partner with top cellars around to bring you honest, memorable wines and spirits.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact Us</h2>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-item" href="tel:+233244254710">
+            <i class="fas fa-phone-alt" aria-hidden="true"></i>
+            <span>+233 24 425 4710</span>
+          </a>
+          <a class="contact-item" href="mailto:tasal.rp@gmail.com">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            <span>tasal.rp@gmail.com</span>
+          </a>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            <span>92 Adjiringano Rd, Accra, Ghana</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Tasal Wine &amp; Liquor. All rights reserved.</p>
+      <nav class="social-links" aria-label="Social media">
+        <a href="https://www.instagram.com/tasalwines_liqour_n_more?jplx=cWx5aXUxaTV4NTgz" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.tiktok.com/@tasalwineliqu?_r=1&_t=ZS-9BuqYIb7oWq" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.facebook.com/share/19p2KGfSq1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵0.00</strong></div>
+    <button class="btn btn-block" data-checkout>Checkout</button>
+  </div>
+</aside>
+  <!-- Step 5: the script tags go here -->
+  <script src="JS/products.js"></script>
+  <script src="JS/cart.js"></script>
+  <script src="JS/home.js"></script>
+</body>
+</html>
